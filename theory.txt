@@ -1,0 +1,89 @@
+1. What is a 2D array in JavaScript? How can you create one?
+Ans : Two Dimensional array in javascript consist of nested arrays inside the main array.
+      for eg : let arr = [[1,2,3],[4,5,6],[7,8,9]],
+      which we can access it via rows and columns, for eg: first element = arr[0][0];
+
+2. How do you access elements in a 2D array?
+Ans : We can access it with targeting respective rows and column,
+    for eg : let arr = [[1,2,3],[4,5,6],[7,8,9]],
+    let firstElement = arr[0][0];
+
+
+3. What are arrays of objects used for in JavaScript?
+Ans : Arrays of objects means array consist of multiple objects, for eg : we want to store multiple users in array we can store it using objects,
+for eg : const users = [{ id:1, name:"Ram"}, {id: 2,name:"Aman"}] this we can store multiple users in Array of object.
+
+
+4. How can you find an object in an array based on a specific property value?
+Ans : We can find an object with specific property using find() method in array,
+for eg: const users = [{ id:1, name:"Ram"}, {id: 2,name:"Aman"}];
+        users.find({id : 1})
+
+5. What is the difference between for...of and for...in loops?
+Ans : for..of loop is used to access the key of object and for...in
+
+6. How can you add a new property to an existing object?
+Ans: We can add a new property with dirrectly append the key to the object,
+for eg: let user = { id:1, name:"Ram"}
+        user.sirname = "Dalvi"
+
+7. What does the map() function do in JavaScript?
+Ans : Map function in javascript is used to access the each element include in array it return new array.
+
+
+8. What is the purpose of the filter() function?
+Ans : filter function also return a new array but based on the specific condition, it return those elements in array which satisfiy condition.
+
+9. How is the reduce() method different from map() and filter()?
+Ans : map function access every element in the array and filter function return new array based on the condtion statisfied and reduce function combine the both values in parameters and it return a single value;
+
+10. What is JSON and how is it related to JavaScript objects?
+Ans : JSON stand for javascript object notation it is an object in json format both key and value pairs are in double quotes and normal javascript object also is in key value pair but keys are not in quotes, we can also convert the JS object to JSON using JSON.Stringify() and JSON to JS object using JSON.Parse();
+
+11. How do you find the length of a string in JavaScript?
+Ans : We can find length of string using length keyword,
+      for eg : let str = "abcd"
+               console.log(str.length)
+
+12. What is the difference between slice(), substring(), and substr()?
+Ans :
+
+13. How can you convert a string to an array?
+Ans : We can convert a string into array using split method injavascript.
+
+14. How do you check if a substring exists in a given string?
+Ans : We can use inlcude method to find the substring inside the string.
+
+15. What does toUpperCase() and toLowerCase() do?
+Ans : In javascript toUpperCase function is to convert the string in uppercase and toLowerCase function is used to convert the string lowercase,
+for eg : let str = "Ram",
+        str.toUpperCase() --> RAM
+        str.toLowerCase() --> ram
+
+
+16. Explain the concept of flags in problem-solving (e.g., using a variable to check if a
+condition is met).
+Ans : A flag is a variable it used boolean values ->true or false, in problem solving it is used to indicate is the condition is statisfied or not while running the program.
+
+
+17. How can a flag variable help control loops or condition checks?
+Ans : A flag variable help to control loops or condition as a indicator that tells the program when to continue, stop and take any action.
+
+18. What is template literal and how is it useful for string formatting?
+Ans : A template literal is used in JavaScript ES6 that allow us to insert variables and multiple lines of code inside the string ->backticks
+
+19. How can you remove whitespace from the beginning and end of a string?
+Ans : We can remove whitespace from the beginning and end of a string by using the trim() function in JavaScript.
+
+20. Explain how to loop through an array of objects to display a particular property.
+Ans : We can use a loop or array method to access that property from each object
+fo eg : using loop
+let users = [{id: 1, name : "Ram}, {id: 1, name : "Aman"}]
+for (let i = 0; i < users.length; i++) {
+  console.log(users[i].name);
+}
+using for of
+for (key of users)
+{
+    key.name
+}
